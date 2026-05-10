@@ -1,0 +1,131 @@
+/*==========================================================
+  LIODEN DEN CSS — Retro Futuristic Theme (GitHub Ready)
+==========================================================*/
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+
+/*==========================================================
+  BACKGROUND IMAGES
+==========================================================*/
+
+:root {
+    --box-bg: url("https://dl.dropboxusercontent.com/scl/fi/x0cbdcxs2cyulta9gr9r9/dark-background-with-purple-squares_1053-430.jpg?rlkey=v1xe3xwfpy6otkjkm6gz8p3hw&raw=1");
+
+    --user-bg: url("https://dl.dropboxusercontent.com/scl/fi/jj9tekyg4cq9ao9hezob1/retrofuturistic-sunset-glowing-grid-horizon-600nw-2697618183.jpg?rlkey=m7x1usv7a9wvz7pt3vnxmi17b&raw=1");
+
+    --cursor-img: url("https://dl.dropboxusercontent.com/scl/fi/5xkonnhb1t4crn7zfhlz0/Untitled481_20260510161501.png?rlkey=pe6riqtrgg39npnr1l27hdiw6&raw=1");
+}
+
+/*==========================================================
+  GLOBAL STYLE
+==========================================================*/
+
+html, body {
+    font-family: 'Open Sans', sans-serif !important;
+    color: #FECF39 !important;
+    background: linear-gradient(to bottom, #180056, #E72094) fixed !important;
+    cursor: var(--cursor-img), auto !important;
+}
+
+/* Text */
+body, p, span, div, td, th, li, small, strong, b, label {
+    color: #FECF39 !important;
+}
+
+/* Links */
+a {
+    color: #FECF39 !important;
+    text-decoration: none !important;
+}
+
+a:hover {
+    color: #fff !important;
+    text-shadow: 0 0 10px #FECF39;
+}
+
+/*==========================================================
+  BOXES
+==========================================================*/
+
+.table,
+.panel,
+.card,
+.well,
+.box,
+.container .content {
+    background: var(--box-bg) center/cover fixed !important;
+    border: 2px solid #FECF39 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 0 10px rgba(254,207,57,0.4);
+}
+
+/* User Info */
+#sidebar .panel:first-of-type {
+    background: var(--user-bg) center/cover !important;
+    border: 2px solid #FECF39 !important;
+}
+
+/*==========================================================
+  HEADERS
+==========================================================*/
+
+h1, h2, h3, h4, h5, h6,
+.panel-heading,
+.table th {
+    color: #FECF39 !important;
+    text-shadow: 0 0 10px #FECF39;
+}
+
+/*==========================================================
+  INPUTS
+==========================================================*/
+
+input, textarea, select, .form-control {
+    background: rgba(24,0,86,0.7) !important;
+    border: 2px solid #FECF39 !important;
+    color: #FECF39 !important;
+}
+
+/*==========================================================
+  BUTTONS
+==========================================================*/
+
+button, .btn, input[type="submit"] {
+    background: linear-gradient(to bottom, #180056, #E72094) !important;
+    border: 2px solid #FECF39 !important;
+    color: #FECF39 !important;
+}
+
+button:hover, .btn:hover {
+    box-shadow: 0 0 15px #FECF39;
+}
+
+/*==========================================================
+  SCROLLBAR
+==========================================================*/
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #180056;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #FECF39;
+}
+
+/* Firefox */
+* {
+    scrollbar-color: #FECF39 #180056;
+}
+
+/*==========================================================
+  CURSOR SUPPORT
+==========================================================*/
+
+* {
+    cursor: var(--cursor-img), auto !important;
+}
